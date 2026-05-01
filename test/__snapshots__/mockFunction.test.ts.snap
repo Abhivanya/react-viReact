@@ -1,0 +1,9 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`generates a greeting 1`] = `
+{
+  "message": "Hello worlds, Alice!",
+  "timestamp": null,
+  "version": 2,
+}
+`;
